@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "934705928736",
+    "firebase_url": "https://smart-agri-a533f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-agri-a533f",
+    "storage_bucket": "smart-agri-a533f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934705928736:android:62f48fc958105f332e7a45",
+        "android_client_info": {
+          "package_name": "com.skullcorp.smartagri"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgqxdVLjprwWMEfPPCkraKj3gX8WsCXRg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
